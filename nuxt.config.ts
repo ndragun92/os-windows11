@@ -83,8 +83,8 @@ export default defineNuxtConfig({
     "@pinia/nuxt",
     // https://tailwindcss.nuxt.dev/
     "@nuxtjs/tailwindcss",
-    // https://v1.image.nuxtjs.org/get-started/
-    "@nuxt/image-edge",
+    // https://image.nuxt.com
+    "@nuxt/image",
     // https://github.com/nuxt-modules/icon
     // https://icones.js.org/collection/all?s=github
     "nuxt-icon",
@@ -92,8 +92,6 @@ export default defineNuxtConfig({
     "@vueuse/nuxt",
     // https://github.com/MorevM/vue-transitions
     "@morev/vue-transitions/nuxt",
-    // https://v1.image.nuxtjs.org/get-started/
-    "@nuxt/image-edge",
     // https://nuxt.com/modules/simple-robots
     "nuxt-simple-robots",
     // https://nuxt.com/modules/simple-sitemap
